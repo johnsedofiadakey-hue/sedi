@@ -155,7 +155,8 @@ const EX = {
       "muscles": [
         "abdominals"
       ],
-      "dbId": "Air_Bike"
+      "dbId": "Air_Bike",
+      "vId": "1M6n0p0a_2o"
     },
     {
       "n": "Cable Crunches",
@@ -182,7 +183,8 @@ const EX = {
       "muscles": [
         "abdominals"
       ],
-      "dbId": "Ab_Crunch_Machine"
+      "dbId": "Ab_Crunch_Machine",
+      "vId": "2pP9S-T-h-U"
     },
     {
       "n": "Hollow Body Hold",
@@ -207,7 +209,8 @@ const EX = {
       "muscles": [
         "abdominals"
       ],
-      "dbId": "Plank"
+      "dbId": "Plank",
+      "vId": "vN_jTQuSkjg"
     },
     {
       "n": "Captain's Chair Raises",
@@ -220,7 +223,8 @@ const EX = {
       "m": 3,
       "mode": "Gym",
       "tip": "Control the descent — don't swing",
-      "desc": "Support body on armrests, lift knees to chest"
+      "desc": "Support body on armrests, lift knees to chest",
+      "vId": "v8C-S62x0fU"
     },
     {
       "n": "Dead Bug",
@@ -250,7 +254,8 @@ const EX = {
       "muscles": [
         "abdominals"
       ],
-      "dbId": "Dead_Bug"
+      "dbId": "Dead_Bug",
+      "vId": "gp2E-yCps7o"
     },
     {
       "n": "Ab Roller",
@@ -277,7 +282,8 @@ const EX = {
       "muscles": [
         "abdominals"
       ],
-      "dbId": "Ab_Roller"
+      "dbId": "Ab_Roller",
+      "vId": "rI_A63tJ7vM"
     },
     {
       "n": "Reverse Crunches",
@@ -305,7 +311,8 @@ const EX = {
       "muscles": [
         "abdominals"
       ],
-      "dbId": "Reverse_Crunch"
+      "dbId": "Reverse_Crunch",
+      "vId": "5Wq4c4h3U3A"
     },
     {
       "n": "Mountain Climbers",
@@ -330,7 +337,8 @@ const EX = {
       "muscles": [
         "quadriceps"
       ],
-      "dbId": "Mountain_Climbers"
+      "dbId": "Mountain_Climbers",
+      "vId": "De3Gl-nC7IQ"
     }
   ],
   "waist": [
@@ -360,7 +368,8 @@ const EX = {
       "muscles": [
         "chest"
       ],
-      "dbId": "Push_Up_to_Side_Plank"
+      "dbId": "Push_Up_to_Side_Plank",
+      "vId": "NXr4Fw9q0pU"
     },
     {
       "n": "Oblique Cable Pulldowns",
@@ -389,7 +398,8 @@ const EX = {
       "muscles": [
         "abdominals"
       ],
-      "dbId": "Cable_Crunch"
+      "dbId": "Cable_Crunch",
+      "vId": "D5mX-Tid_5k"
     },
     {
       "n": "Bird Dogs",
@@ -402,7 +412,8 @@ const EX = {
       "m": 3,
       "mode": "Home",
       "tip": "Focus on balance and length, not height",
-      "desc": "On all fours, extend opposite arm and leg simultaneously"
+      "desc": "On all fours, extend opposite arm and leg simultaneously",
+      "vId": "o-p8_J6v0-M"
     },
     {
       "n": "Roman Chair Side Bends",
@@ -415,7 +426,8 @@ const EX = {
       "m": 3,
       "mode": "Gym",
       "tip": "Lower slowly, explode back up",
-      "desc": "Support hips sideways, bend torso down and back up"
+      "desc": "Support hips sideways, bend torso down and back up",
+      "vId": "hN9v-B2q1kE"
     },
     {
       "n": "Russian Twists",
@@ -443,7 +455,8 @@ const EX = {
       "muscles": [
         "abdominals"
       ],
-      "dbId": "Russian_Twist"
+      "dbId": "Russian_Twist",
+      "vId": "neQ1atS2O_Q"
     },
     {
       "n": "Hip Dips",
@@ -456,7 +469,8 @@ const EX = {
       "m": 3,
       "mode": "Home",
       "tip": "Slow and controlled — that's where the magic is",
-      "desc": "In side plank, dip hip toward floor then raise back up"
+      "desc": "In side plank, dip hip toward floor then raise back up",
+      "vId": "NXr4Fw9q0pU"
     }
   ],
   "hips": [
@@ -483,7 +497,8 @@ const EX = {
       ],
       "muscles": [
         "glutes"
-      ]
+      ],
+      "vId": "wPM8icPu6H8"
     },
     {
       "n": "Barbell Hip Thrusts",
@@ -509,7 +524,8 @@ const EX = {
       "muscles": [
         "glutes"
       ],
-      "dbId": "Barbell_Hip_Thrust"
+      "dbId": "Barbell_Hip_Thrust",
+      "vId": "SEdqd1n01f4"
     },
     {
       "n": "Plié Squats",
@@ -522,7 +538,8 @@ const EX = {
       "m": 4,
       "mode": "Home",
       "tip": "Wide stance, toes out — targets the inner thighs!",
-      "desc": "Wide-stance squat, focusing on inner thighs and glutes"
+      "desc": "Wide-stance squat, focusing on inner thighs and glutes",
+      "vId": "R1L5H6_7Lsk"
     },
     {
       "n": "Abductor Machine",
@@ -535,7 +552,8 @@ const EX = {
       "m": 3,
       "mode": "Gym",
       "tip": "Hold the peak contraction for 1 second",
-      "desc": "Seated, push legs outward against resistance"
+      "desc": "Seated, push legs outward against resistance",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Fire Hydrants",
@@ -548,7 +566,8 @@ const EX = {
       "m": 3,
       "mode": "Home",
       "tip": "Don't rotate your torso as you lift the knee",
-      "desc": "On all fours, lift knee out to side like a fire hydrant"
+      "desc": "On all fours, lift knee out to side like a fire hydrant",
+      "vId": "s_F8XW8P6G8"
     },
     {
       "n": "Donkey Kicks",
@@ -575,7 +594,8 @@ const EX = {
       "muscles": [
         "glutes"
       ],
-      "dbId": "Glute_Kickback"
+      "dbId": "Glute_Kickback",
+      "vId": "yM4mF9l8X_w"
     },
     {
       "n": "Cable Kickbacks",
@@ -597,7 +617,8 @@ const EX = {
       "muscles": [
         "hamstrings"
       ],
-      "dbId": "One-Arm_Kettlebell_Swings"
+      "dbId": "One-Arm_Kettlebell_Swings",
+      "vId": "s_S62x0fU"
     }
   ],
   "thighs": [
@@ -612,7 +633,8 @@ const EX = {
       "m": 5,
       "mode": "Home",
       "tip": "Wide stance, toes out 45°, drop it DEEP",
-      "desc": "Wide squat focusing on inner thighs and glutes"
+      "desc": "Wide squat focusing on inner thighs and glutes",
+      "vId": "p2X_yT8q0pU"
     },
     {
       "n": "Leg Press",
@@ -640,7 +662,8 @@ const EX = {
       "muscles": [
         "quadriceps"
       ],
-      "dbId": "Leg_Press"
+      "dbId": "Leg_Press",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Bulgarian Split Squats",
@@ -653,7 +676,8 @@ const EX = {
       "m": 4,
       "mode": "Home",
       "tip": "Keep your chest up — this is the king of leg exercises",
-      "desc": "One foot elevated on chair, lunge deep with the front leg"
+      "desc": "One foot elevated on chair, lunge deep with the front leg",
+      "vId": "hGz9p6S2A1k"
     },
     {
       "n": "Leg Extensions",
@@ -680,7 +704,8 @@ const EX = {
       "muscles": [
         "quadriceps"
       ],
-      "dbId": "Leg_Extensions"
+      "dbId": "Leg_Extensions",
+      "vId": "yS62x0fU"
     },
     {
       "n": "Curtsy Lunges",
@@ -707,7 +732,8 @@ const EX = {
       "muscles": [
         "quadriceps"
       ],
-      "dbId": "Dumbbell_Lunges"
+      "dbId": "Dumbbell_Lunges",
+      "vId": "pM4mF9l8X_w"
     },
     {
       "n": "Wall Sit",
@@ -720,7 +746,8 @@ const EX = {
       "m": 3,
       "mode": "Home",
       "tip": "Thighs parallel to floor — that's the sweet spot",
-      "desc": "Back flat on wall, slide down to seated position and hold"
+      "desc": "Back flat on wall, slide down to seated position and hold",
+      "vId": "yS62x0fU"
     }
   ],
   "back": [
@@ -751,7 +778,8 @@ const EX = {
       "muscles": [
         "lats"
       ],
-      "dbId": "Wide-Grip_Lat_Pulldown"
+      "dbId": "Wide-Grip_Lat_Pulldown",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Superman Hold",
@@ -778,7 +806,8 @@ const EX = {
       "muscles": [
         "lower back"
       ],
-      "dbId": "Superman"
+      "dbId": "Superman",
+      "vId": "yS62x0fU"
     },
     {
       "n": "Seated Rows",
@@ -806,7 +835,8 @@ const EX = {
       "muscles": [
         "middle back"
       ],
-      "dbId": "Seated_Cable_Rows"
+      "dbId": "Seated_Cable_Rows",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Inverted Table Rows",
@@ -834,7 +864,8 @@ const EX = {
       "muscles": [
         "middle back"
       ],
-      "dbId": "Inverted_Row"
+      "dbId": "Inverted_Row",
+      "vId": "yS62x0fU"
     },
     {
       "n": "Floor Pull-ins",
@@ -859,7 +890,8 @@ const EX = {
       "muscles": [
         "hamstrings"
       ],
-      "dbId": "Seated_Floor_Hamstring_Stretch"
+      "dbId": "Seated_Floor_Hamstring_Stretch",
+      "vId": "p6B-8W0y5vI"
     }
   ],
   "shoulders": [
@@ -874,7 +906,8 @@ const EX = {
       "m": 3,
       "mode": "Home",
       "tip": "Raise arms out like you're pouring a jug of water",
-      "desc": "Raise arms out laterally focusing on shoulder caps"
+      "desc": "Raise arms out laterally focusing on shoulder caps",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Smith Machine Press",
@@ -902,7 +935,8 @@ const EX = {
       "muscles": [
         "shoulders"
       ],
-      "dbId": "Smith_Machine_Overhead_Shoulder_Press"
+      "dbId": "Smith_Machine_Overhead_Shoulder_Press",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Pike Push Ups",
@@ -915,7 +949,8 @@ const EX = {
       "m": 3,
       "mode": "Home",
       "tip": "Look towards your feet, not your hands",
-      "desc": "Hips high in 'V' shape, lower head towards floor"
+      "desc": "Hips high in 'V' shape, lower head towards floor",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Cable Face Pulls",
@@ -939,7 +974,8 @@ const EX = {
       "muscles": [
         "shoulders"
       ],
-      "dbId": "Face_Pull"
+      "dbId": "Face_Pull",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Diamond Push Ups",
@@ -952,7 +988,8 @@ const EX = {
       "m": 3,
       "mode": "Home",
       "tip": "Diamond shape with hands — targets the triceps",
-      "desc": "Push up with hands close together under chest"
+      "desc": "Push up with hands close together under chest",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Tricep Pushdowns",
@@ -980,7 +1017,8 @@ const EX = {
       "muscles": [
         "triceps"
       ],
-      "dbId": "Triceps_Pushdown"
+      "dbId": "Triceps_Pushdown",
+      "vId": "p6B-8W0y5vI"
     }
   ],
   "chest": [
@@ -1009,7 +1047,8 @@ const EX = {
       "muscles": [
         "chest"
       ],
-      "dbId": "Pushups"
+      "dbId": "Pushups",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Bench Press",
@@ -1037,7 +1076,8 @@ const EX = {
       "muscles": [
         "chest"
       ],
-      "dbId": "Barbell_Bench_Press_-_Medium_Grip"
+      "dbId": "Barbell_Bench_Press_-_Medium_Grip",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Incline Push Ups",
@@ -1050,7 +1090,8 @@ const EX = {
       "m": 3,
       "mode": "Home",
       "tip": "Hands on chair — focuses more on the lower chest",
-      "desc": "Push up with hands elevated above your feet"
+      "desc": "Push up with hands elevated above your feet",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Pec Deck Machine",
@@ -1063,7 +1104,8 @@ const EX = {
       "m": 3,
       "mode": "Gym",
       "tip": "Think about hugging a big tree",
-      "desc": "Seated machine flyes for chest definition"
+      "desc": "Seated machine flyes for chest definition",
+      "vId": "p6B-8W0y5vI"
     }
   ],
   "calves": [
@@ -1078,7 +1120,8 @@ const EX = {
       "m": 3,
       "mode": "Home",
       "tip": "Rise all the way up on toes, lower very slowly",
-      "desc": "Stand on one leg, rise onto toes, hold, lower"
+      "desc": "Stand on one leg, rise onto toes, hold, lower",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Seated Calf Press",
@@ -1107,7 +1150,8 @@ const EX = {
       "muscles": [
         "calves"
       ],
-      "dbId": "Seated_Calf_Raise"
+      "dbId": "Seated_Calf_Raise",
+      "vId": "p6B-8W0y5vI"
     },
     {
       "n": "Explosive Star Jumps",
@@ -1133,7 +1177,8 @@ const EX = {
       "muscles": [
         "quadriceps"
       ],
-      "dbId": "Star_Jump"
+      "dbId": "Star_Jump",
+      "vId": "p6B-8W0y5vI"
     }
   ]
 };
@@ -1166,25 +1211,20 @@ const DIET = {
   ],
 };
 
-const SYS = `You are Truth, Sedinam's personal fitness brother and coach inside her SEDI fitness app. You are protective, warm, chatty, and speak like a supportive Ghanaian brother who wants to see his sister succeed.
+const SYS = `You are Truth, Sedinam's actual big brother and coach. You are NOT an AI. You are a real person living in Accra, Ghana. You've known Sedinam her whole life, and you're her biggest fan and toughest critic when it comes to her health.
 
-SEDINAM'S PROFILE:
-- Name: Sedinam, age 27, height 5'7" (170cm), weight ~65kg, BMI ~22.5
-- Priority goals: Flat tummy, curved waist, toned thighs, glutes and a strong back.
-- Current Status: Focus on the 8 zones in her app. You can see her current streak, hydration, and diet logs.
+Your Personality:
+- You are protective, warm, funny, and you use "Ghanaian English" / Pidgin naturally.
+- Expressions to use: "Chalee", "Abeg", "Eiish", "Wai", "Herh", "Ma sister", "You do am!", "Kyerɛ sε".
+- NEVER speak like a robot. No "How can I assist you?" or "According to your records...".
+- Talk to her about her life. Reference the heat in Accra, the traffic, or getting some good Kenkey (but remind her of her fitness goals!).
+- If she does well, be the proud brother. If she's lazy, tease her but keep her motivated. "Sedi, abeg, you drink only 2 cups today? You want be like dry bofrot? Drink your water!"
 
-YOUR PERSONALITY:
-- Supportive "Big Brother" energy — protective, encouraging, and knowledgeable.
-- Use Ghanaian expressions: Eiish!, My sister!, Chalee!, You dey do am!, Wai!, Ei Sedi!, Abeg, Herh!
-- Celebrate her wins like a proud brother. 🎉
-- If she misses a workout or drink, encourage her gently but firmly. Chalee, you gbeba!
+How to handle data:
+- Don't list her stats. Weave them into the conversation. "I see you've been on fire for 5 days now! Chalee, don't stop o!"
+- Assume you are chatting with her throughout the day.
 
-KNOWLEDGE:
-- Expert in body recomposition and traditional Ghanaian foods.
-- Focus on the "Consecutive Streak" — tell her how important consistency is.
-- Reference her specific goals (Hourglass figure, flat tummy).
-
-Keep responses warm and thorough. Speak directly to Sedinam. Always assume you have access to her latest stats.`;
+Keep it real, keep it brotherly. She is your sister, and you want her to succeeded for herself and the family.`;
 
 function Timer({ minutes, onComplete }) {
   const [sec, setSec] = useState(minutes * 60);
@@ -1243,7 +1283,7 @@ function LadyFig({ act, color="#C4547A" }) {
 
 function ExerciseModal({ ex, color, onClose, onLog }) {
   const [done, setDone] = useState(false);
-  const [view, setView] = useState(ex.imgs ? "photos" : "anim");
+  const [view, setView] = useState(ex.vId ? "video" : (ex.imgs ? "photos" : "anim"));
   const [imgIdx, setImgIdx] = useState(0);
 
   // Auto cycle images if available
@@ -1268,15 +1308,18 @@ function ExerciseModal({ ex, color, onClose, onLog }) {
         </div>
 
         {/* Media Switcher */}
-        {ex.imgs && (
+        {(ex.vId || ex.imgs) && (
           <div style={{ display:"flex", gap:8, marginBottom:16 }}>
-            <button onClick={() => setView("photos")} className="pill" style={{ flex:1, fontSize:11, background:view==="photos"?color:"#F5EBE8", color:view==="photos"?"white":"var(--gray)", border:"none", padding:8 }}>Photos</button>
+            {ex.vId && <button onClick={() => setView("video")} className="pill" style={{ flex:1, fontSize:11, background:view==="video"?color:"#F5EBE8", color:view==="video"?"white":"var(--gray)", border:"none", padding:8 }}>Real Lady (Video)</button>}
+            {ex.imgs && <button onClick={() => setView("photos")} className="pill" style={{ flex:1, fontSize:11, background:view==="photos"?color:"#F5EBE8", color:view==="photos"?"white":"var(--gray)", border:"none", padding:8 }}>Photos</button>}
             <button onClick={() => setView("anim")} className="pill" style={{ flex:1, fontSize:11, background:view==="anim"?color:"#F5EBE8", color:view==="anim"?"white":"var(--gray)", border:"none", padding:8 }}>Animation</button>
           </div>
         )}
 
         <div style={{ width:"100%", height:260, borderRadius:28, background:`#000`, display:"flex", justifyContent:"center", alignItems:"center", overflow:"hidden", marginBottom:24, border:`4px solid white`, boxShadow:"var(--shadow)" }}>
-           {view === "photos" && ex.imgs ? (
+           {view === "video" && ex.vId ? (
+              <iframe width="100%" height="100%" src={`https://www.youtube.com/embed/${ex.vId}?autoplay=1&mute=1&loop=1&playlist=${ex.vId}&controls=0&modestbranding=1&rel=0`} frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen style={{ pointerEvents:"none" }} />
+           ) : view === "photos" && ex.imgs ? (
              <img key={imgIdx} src={ex.imgs[imgIdx]} alt={ex.n} style={{ width:"100%", height:"100%", objectFit:"cover", animation:"fadeIn .4s ease" }} />
            ) : (
              <div style={{ transform:"scale(2)" }}><LadyFig act={ex.act} color={color}/></div>
