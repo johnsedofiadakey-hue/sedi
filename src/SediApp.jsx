@@ -127,66 +127,1014 @@ const ZONES = [
 ];
 
 const EX = {
-  abs: [
-    { n: "Bicycle Crunches", s: "3×20", eq: "None", alt: "Slower tempo for tension", cal: 45, d: 2, act: "crunch", m: 2, mode: "Home", tip: "Keep lower back pressed to floor throughout", desc: "Lie on back, alternate elbow to opposite knee in cycling motion" },
-    { n: "Cable Crunches", s: "3×15", eq: "Cable Machine", alt: "Hollow Body Hold", cal: 55, d: 3, act: "crunch", m: 3, mode: "Gym", tip: "Focus on bringing head to knees, not just pulling", desc: "Kneeling at pulley, pull weight down using core" },
-    { n: "Hollow Body Hold", s: "3×45s", eq: "None", alt: "Bent knees for easier", cal: 50, d: 4, act: "plank", m: 2, mode: "Home", tip: "The ultimate core builder — squeeze everything!", desc: "Lie on back, lift legs and shoulders, form a 'banana' shape" },
-    { n: "Captain's Chair Raises", s: "3×12", eq: "Vertical Knee Raise Station", alt: "Floor Leg Raises", cal: 50, d: 3, act: "lift", m: 3, mode: "Gym", tip: "Control the descent — don't swing", desc: "Support body on armrests, lift knees to chest" },
-    { n: "Dead Bug", s: "3×12", eq: "None", alt: "Hand on opposite knee", cal: 40, d: 2, act: "plank", m: 3, mode: "Home", tip: "Perfect for deep core stabilization and flat tummy", desc: "Opposite arm and leg extend while keeping back flat" },
-    { n: "Ab Roller", s: "3×10", eq: "Ab Wheel", alt: "Inchworms", cal: 60, d: 4, act: "plank", m: 3, mode: "Gym", tip: "Only go as far as you can while keeping back flat", desc: "Roll wheel out from kneeling position, then back" },
-    { n: "Reverse Crunches", s: "3×15", eq: "None", alt: "Decline Bench", cal: 40, d: 2, act: "crunch", m: 3, mode: "Home", tip: "Lift hips off the floor, don't just kick legs", desc: "Lie on back, pull knees to chest lifting hips slightly" },
-    { n: "Mountain Climbers", s: "3×40s", eq: "None", alt: "Slow tempo for core", cal: 75, d: 2, act: "jump", m: 2, mode: "Home", tip: "Keep your weight over your wrists", desc: "High plank, alternate knees to chest rapidly" }
+  "abs": [
+    {
+      "n": "Bicycle Crunches",
+      "s": "3×20",
+      "eq": "None",
+      "alt": "Slower tempo for tension",
+      "cal": 45,
+      "d": 2,
+      "act": "crunch",
+      "m": 2,
+      "mode": "Home",
+      "tip": "Keep lower back pressed to floor throughout",
+      "desc": "Lie on back, alternate elbow to opposite knee in cycling motion",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Air_Bike/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Air_Bike/1.jpg"
+      ],
+      "guide": [
+        "Lie flat on the floor with your lower back pressed to the ground. For this exercise, you will need to put your hands beside your head. Be careful however to not strain with the neck as you perform it. Now lift your shoulders into the crunch position.",
+        "Bring knees up to where they are perpendicular to the floor, with your lower legs parallel to the floor. This will be your starting position.",
+        "Now simultaneously, slowly go through a cycle pedal motion kicking forward with the right leg and bringing in the knee of the left leg. Bring your right elbow close to your left knee by crunching to the side, as you breathe out.",
+        "Go back to the initial position as you breathe in.",
+        "Crunch to the opposite side as you cycle your legs and bring closer your left elbow to your right knee and exhale.",
+        "Continue alternating in this manner until all of the recommended repetitions for each side have been completed."
+      ],
+      "muscles": [
+        "abdominals"
+      ],
+      "dbId": "Air_Bike"
+    },
+    {
+      "n": "Cable Crunches",
+      "s": "3×15",
+      "eq": "Cable Machine",
+      "alt": "Hollow Body Hold",
+      "cal": 55,
+      "d": 3,
+      "act": "crunch",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Focus on bringing head to knees, not just pulling",
+      "desc": "Kneeling at pulley, pull weight down using core",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ab_Crunch_Machine/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ab_Crunch_Machine/1.jpg"
+      ],
+      "guide": [
+        "Select a light resistance and sit down on the ab machine placing your feet under the pads provided and grabbing the top handles. Your arms should be bent at a 90 degree angle as you rest the triceps on the pads provided. This will be your starting position.",
+        "At the same time, begin to lift the legs up as you crunch your upper torso. Breathe out as you perform this movement. Tip: Be sure to use a slow and controlled motion. Concentrate on using your abs to move the weight while relaxing your legs and feet.",
+        "After a second pause, slowly return to the starting position as you breathe in.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ],
+      "muscles": [
+        "abdominals"
+      ],
+      "dbId": "Ab_Crunch_Machine"
+    },
+    {
+      "n": "Hollow Body Hold",
+      "s": "3×45s",
+      "eq": "None",
+      "alt": "Bent knees for easier",
+      "cal": 50,
+      "d": 4,
+      "act": "plank",
+      "m": 2,
+      "mode": "Home",
+      "tip": "The ultimate core builder — squeeze everything!",
+      "desc": "Lie on back, lift legs and shoulders, form a 'banana' shape",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/1.jpg"
+      ],
+      "guide": [
+        "Get into a prone position on the floor, supporting your weight on your toes and your forearms. Your arms are bent and directly below the shoulder.",
+        "Keep your body straight at all times, and hold this position as long as possible. To increase difficulty, an arm or leg can be raised."
+      ],
+      "muscles": [
+        "abdominals"
+      ],
+      "dbId": "Plank"
+    },
+    {
+      "n": "Captain's Chair Raises",
+      "s": "3×12",
+      "eq": "Vertical Knee Raise Station",
+      "alt": "Floor Leg Raises",
+      "cal": 50,
+      "d": 3,
+      "act": "lift",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Control the descent — don't swing",
+      "desc": "Support body on armrests, lift knees to chest"
+    },
+    {
+      "n": "Dead Bug",
+      "s": "3×12",
+      "eq": "None",
+      "alt": "Hand on opposite knee",
+      "cal": 40,
+      "d": 2,
+      "act": "plank",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Perfect for deep core stabilization and flat tummy",
+      "desc": "Opposite arm and leg extend while keeping back flat",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dead_Bug/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dead_Bug/1.jpg"
+      ],
+      "guide": [
+        "Begin lying on your back with your hands extended above you toward the ceiling.",
+        "Bring your feet, knees, and hips up to 90 degrees.",
+        "Exhale hard to bring your ribcage down and flatten your back onto the floor, rotating your pelvis up and squeezing your glutes. Hold this position throughout the movement. This will be your starting position.",
+        "Initiate the exercise by extending one leg, straightening the knee and hip to bring the leg just above the ground.",
+        "Maintain the position of your lumbar and pelvis as you perform the movement, as your back is going to want to arch.",
+        "Stay tight and return the working leg to the starting position.",
+        "Repeat on the opposite side, alternating until the set is complete."
+      ],
+      "muscles": [
+        "abdominals"
+      ],
+      "dbId": "Dead_Bug"
+    },
+    {
+      "n": "Ab Roller",
+      "s": "3×10",
+      "eq": "Ab Wheel",
+      "alt": "Inchworms",
+      "cal": 60,
+      "d": 4,
+      "act": "plank",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Only go as far as you can while keeping back flat",
+      "desc": "Roll wheel out from kneeling position, then back",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ab_Roller/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ab_Roller/1.jpg"
+      ],
+      "guide": [
+        "Hold the Ab Roller with both hands and kneel on the floor.",
+        "Now place the ab roller on the floor in front of you so that you are on all your hands and knees (as in a kneeling push up position). This will be your starting position.",
+        "Slowly roll the ab roller straight forward, stretching your body into a straight position. Tip: Go down as far as you can without touching the floor with your body. Breathe in during this portion of the movement.",
+        "After a pause at the stretched position, start pulling yourself back to the starting position as you breathe out. Tip: Go slowly and keep your abs tight at all times."
+      ],
+      "muscles": [
+        "abdominals"
+      ],
+      "dbId": "Ab_Roller"
+    },
+    {
+      "n": "Reverse Crunches",
+      "s": "3×15",
+      "eq": "None",
+      "alt": "Decline Bench",
+      "cal": 40,
+      "d": 2,
+      "act": "crunch",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Lift hips off the floor, don't just kick legs",
+      "desc": "Lie on back, pull knees to chest lifting hips slightly",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Crunch/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Crunch/1.jpg"
+      ],
+      "guide": [
+        "Lie down on the floor with your legs fully extended and arms to the side of your torso with the palms on the floor. Your arms should be stationary for the entire exercise.",
+        "Move your legs up so that your thighs are perpendicular to the floor and feet are together and parallel to the floor. This is the starting position.",
+        "While inhaling, move your legs towards the torso as you roll your pelvis backwards and you raise your hips off the floor. At the end of this movement your knees will be touching your chest.",
+        "Hold the contraction for a second and move your legs back to the starting position while exhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "muscles": [
+        "abdominals"
+      ],
+      "dbId": "Reverse_Crunch"
+    },
+    {
+      "n": "Mountain Climbers",
+      "s": "3×40s",
+      "eq": "None",
+      "alt": "Slow tempo for core",
+      "cal": 75,
+      "d": 2,
+      "act": "jump",
+      "m": 2,
+      "mode": "Home",
+      "tip": "Keep your weight over your wrists",
+      "desc": "High plank, alternate knees to chest rapidly",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Mountain_Climbers/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Mountain_Climbers/1.jpg"
+      ],
+      "guide": [
+        "Begin in a pushup position, with your weight supported by your hands and toes. Flexing the knee and hip, bring one leg until the knee is approximately under the hip. This will be your starting position.",
+        "Explosively reverse the positions of your legs, extending the bent leg until the leg is straight and supported by the toe, and bringing the other foot up with the hip and knee flexed. Repeat in an alternating fashion for 20-30 seconds."
+      ],
+      "muscles": [
+        "quadriceps"
+      ],
+      "dbId": "Mountain_Climbers"
+    }
   ],
-  waist: [
-    { n: "Side Plank", s: "3×45s/side", eq: "None", alt: "Side Plank Dips", cal: 45, d: 3, act: "plank", m: 3, mode: "Home", tip: "Keep a straight line from head to heels", desc: "Side forearm plank, hips up, holding steady" },
-    { n: "Oblique Cable Pulldowns", s: "3×15/side", eq: "Cable Machine", alt: "Bird Dogs", cal: 45, d: 2, act: "row", m: 3, mode: "Gym", tip: "Pull with your side, not your hand", desc: "High pulley, side facing, pull handle to hip" },
-    { n: "Bird Dogs", s: "3×12/side", eq: "None", alt: "Elevated Bird Dog", cal: 35, d: 2, act: "plank", m: 3, mode: "Home", tip: "Focus on balance and length, not height", desc: "On all fours, extend opposite arm and leg simultaneously" },
-    { n: "Roman Chair Side Bends", s: "3×12/side", eq: "Hyperextension Bench", alt: "Standing Side Reach", cal: 50, d: 3, act: "lift", m: 3, mode: "Gym", tip: "Lower slowly, explode back up", desc: "Support hips sideways, bend torso down and back up" },
-    { n: "Russian Twists", s: "3×24", eq: "None", alt: "Feet on floor to ease", cal: 40, d: 2, act: "twist", m: 2, mode: "Home", tip: "Rotate the ribcage, not just the arms", desc: "Seated, feet off floor, rotate torso side to side" },
-    { n: "Hip Dips", s: "3×15/side", eq: "None", alt: "Knee Dips", cal: 40, d: 2, act: "thrust", m: 3, mode: "Home", tip: "Slow and controlled — that's where the magic is", desc: "In side plank, dip hip toward floor then raise back up" }
+  "waist": [
+    {
+      "n": "Side Plank",
+      "s": "3×45s/side",
+      "eq": "None",
+      "alt": "Side Plank Dips",
+      "cal": 45,
+      "d": 3,
+      "act": "plank",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Keep a straight line from head to heels",
+      "desc": "Side forearm plank, hips up, holding steady",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push_Up_to_Side_Plank/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push_Up_to_Side_Plank/1.jpg"
+      ],
+      "guide": [
+        "Get into pushup position on the toes with your hands just outside of shoulder width.",
+        "Perform a pushup by allowing the elbows to flex. As you descend, keep your body straight.",
+        "Do one pushup and as you come up, shift your weight on the left side of the body, twist to the side while bringing the right arm up towards the ceiling in a side plank.",
+        "Lower the arm back to the floor for another pushup and then twist to the other side.",
+        "Repeat the series, alternating each side, for 10 or more reps."
+      ],
+      "muscles": [
+        "chest"
+      ],
+      "dbId": "Push_Up_to_Side_Plank"
+    },
+    {
+      "n": "Oblique Cable Pulldowns",
+      "s": "3×15/side",
+      "eq": "Cable Machine",
+      "alt": "Bird Dogs",
+      "cal": 45,
+      "d": 2,
+      "act": "row",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Pull with your side, not your hand",
+      "desc": "High pulley, side facing, pull handle to hip",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crunch/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crunch/1.jpg"
+      ],
+      "guide": [
+        "Kneel below a high pulley that contains a rope attachment.",
+        "Grasp cable rope attachment and lower the rope until your hands are placed next to your face.",
+        "Flex your hips slightly and allow the weight to hyperextend the lower back. This will be your starting position.",
+        "With the hips stationary, flex the waist as you contract the abs so that the elbows travel towards the middle of the thighs. Exhale as you perform this portion of the movement and hold the contraction for a second.",
+        "Slowly return to the starting position as you inhale. Tip: Make sure that you keep constant tension on the abs throughout the movement. Also, do not choose a weight so heavy that the lower back handles the brunt of the work.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "muscles": [
+        "abdominals"
+      ],
+      "dbId": "Cable_Crunch"
+    },
+    {
+      "n": "Bird Dogs",
+      "s": "3×12/side",
+      "eq": "None",
+      "alt": "Elevated Bird Dog",
+      "cal": 35,
+      "d": 2,
+      "act": "plank",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Focus on balance and length, not height",
+      "desc": "On all fours, extend opposite arm and leg simultaneously"
+    },
+    {
+      "n": "Roman Chair Side Bends",
+      "s": "3×12/side",
+      "eq": "Hyperextension Bench",
+      "alt": "Standing Side Reach",
+      "cal": 50,
+      "d": 3,
+      "act": "lift",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Lower slowly, explode back up",
+      "desc": "Support hips sideways, bend torso down and back up"
+    },
+    {
+      "n": "Russian Twists",
+      "s": "3×24",
+      "eq": "None",
+      "alt": "Feet on floor to ease",
+      "cal": 40,
+      "d": 2,
+      "act": "twist",
+      "m": 2,
+      "mode": "Home",
+      "tip": "Rotate the ribcage, not just the arms",
+      "desc": "Seated, feet off floor, rotate torso side to side",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Russian_Twist/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Russian_Twist/1.jpg"
+      ],
+      "guide": [
+        "Lie down on the floor placing your feet either under something that will not move or by having a partner hold them. Your legs should be bent at the knees.",
+        "Elevate your upper body so that it creates an imaginary V-shape with your thighs. Your arms should be fully extended in front of you perpendicular to your torso and with the hands clasped. This is the starting position.",
+        "Twist your torso to the right side until your arms are parallel with the floor while breathing out.",
+        "Hold the contraction for a second and move back to the starting position while breathing out. Now move to the opposite side performing the same techniques you applied to the right side.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "muscles": [
+        "abdominals"
+      ],
+      "dbId": "Russian_Twist"
+    },
+    {
+      "n": "Hip Dips",
+      "s": "3×15/side",
+      "eq": "None",
+      "alt": "Knee Dips",
+      "cal": 40,
+      "d": 2,
+      "act": "thrust",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Slow and controlled — that's where the magic is",
+      "desc": "In side plank, dip hip toward floor then raise back up"
+    }
   ],
-  hips: [
-    { n: "Glute Bridges", s: "3×25", eq: "None", alt: "Single Leg Bridge", cal: 40, d: 1, act: "thrust", m: 3, mode: "Home", tip: "Squeeze glutes HARD for 2 full seconds at the top", desc: "Lie on back, knees bent, thrust hips up and hold" },
-    { n: "Barbell Hip Thrusts", s: "4×10", eq: "Barbell & Bench", alt: "Single-Leg Glute Bridge", cal: 80, d: 3, act: "thrust", m: 5, mode: "Gym", tip: "Tuck chin, ribs down, drive through heels", desc: "Weighted thrust for maximum glute engagement" },
-    { n: "Plié Squats", s: "4×20", eq: "None", alt: "Dumbbell Plié", cal: 55, d: 2, act: "squat", m: 4, mode: "Home", tip: "Wide stance, toes out — targets the inner thighs!", desc: "Wide-stance squat, focusing on inner thighs and glutes" },
-    { n: "Abductor Machine", s: "3×15", eq: "Hip Abductor Machine", alt: "Fire Hydrants", cal: 45, d: 2, act: "plank", m: 3, mode: "Gym", tip: "Hold the peak contraction for 1 second", desc: "Seated, push legs outward against resistance" },
-    { n: "Fire Hydrants", s: "3×20/side", eq: "None", alt: "Banded Hydrants", cal: 40, d: 1, act: "fire", m: 3, mode: "Home", tip: "Don't rotate your torso as you lift the knee", desc: "On all fours, lift knee out to side like a fire hydrant" },
-    { n: "Donkey Kicks", s: "3×20/side", eq: "None", alt: "Banded Kicks", cal: 40, d: 2, act: "fire", m: 4, mode: "Home", tip: "Flex your foot as you kick back for more glute squeeze", desc: "On all fours, kick one leg straight back and up" },
-    { n: "Cable Kickbacks", s: "3×12/side", eq: "Cable Machine", alt: "Donkey Kicks", cal: 50, d: 3, act: "fire", m: 4, mode: "Gym", tip: "Kick straight back, don't arch your spine", desc: "Low pulley, kick leg back focusing on glute squeeze" }
+  "hips": [
+    {
+      "n": "Glute Bridges",
+      "s": "3×25",
+      "eq": "None",
+      "alt": "Single Leg Bridge",
+      "cal": 40,
+      "d": 1,
+      "act": "thrust",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Squeeze glutes HARD for 2 full seconds at the top",
+      "desc": "Lie on back, knees bent, thrust hips up and hold",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Glute_Bridge/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Glute_Bridge/1.jpg"
+      ],
+      "guide": [
+        "Begin seated on the ground with a loaded barbell over your legs. Using a fat bar or having a pad on the bar can greatly reduce the discomfort caused by this exercise. Roll the bar so that it is directly above your hips, and lay down flat on the floor.",
+        "Begin the movement by driving through with your heels, extending your hips vertically through the bar. Your weight should be supported by your upper back and the heels of your feet.",
+        "Extend as far as possible, then reverse the motion to return to the starting position."
+      ],
+      "muscles": [
+        "glutes"
+      ]
+    },
+    {
+      "n": "Barbell Hip Thrusts",
+      "s": "4×10",
+      "eq": "Barbell & Bench",
+      "alt": "Single-Leg Glute Bridge",
+      "cal": 80,
+      "d": 3,
+      "act": "thrust",
+      "m": 5,
+      "mode": "Gym",
+      "tip": "Tuck chin, ribs down, drive through heels",
+      "desc": "Weighted thrust for maximum glute engagement",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Hip_Thrust/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Hip_Thrust/1.jpg"
+      ],
+      "guide": [
+        "Begin seated on the ground with a bench directly behind you. Have a loaded barbell over your legs. Using a fat bar or having a pad on the bar can greatly reduce the discomfort caused by this exercise.",
+        "Roll the bar so that it is directly above your hips, and lean back against the bench so that your shoulder blades are near the top of it.",
+        "Begin the movement by driving through your feet, extending your hips vertically through the bar. Your weight should be supported by your shoulder blades and your feet. Extend as far as possible, then reverse the motion to return to the starting position."
+      ],
+      "muscles": [
+        "glutes"
+      ],
+      "dbId": "Barbell_Hip_Thrust"
+    },
+    {
+      "n": "Plié Squats",
+      "s": "4×20",
+      "eq": "None",
+      "alt": "Dumbbell Plié",
+      "cal": 55,
+      "d": 2,
+      "act": "squat",
+      "m": 4,
+      "mode": "Home",
+      "tip": "Wide stance, toes out — targets the inner thighs!",
+      "desc": "Wide-stance squat, focusing on inner thighs and glutes"
+    },
+    {
+      "n": "Abductor Machine",
+      "s": "3×15",
+      "eq": "Hip Abductor Machine",
+      "alt": "Fire Hydrants",
+      "cal": 45,
+      "d": 2,
+      "act": "plank",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Hold the peak contraction for 1 second",
+      "desc": "Seated, push legs outward against resistance"
+    },
+    {
+      "n": "Fire Hydrants",
+      "s": "3×20/side",
+      "eq": "None",
+      "alt": "Banded Hydrants",
+      "cal": 40,
+      "d": 1,
+      "act": "fire",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Don't rotate your torso as you lift the knee",
+      "desc": "On all fours, lift knee out to side like a fire hydrant"
+    },
+    {
+      "n": "Donkey Kicks",
+      "s": "3×20/side",
+      "eq": "None",
+      "alt": "Banded Kicks",
+      "cal": 40,
+      "d": 2,
+      "act": "fire",
+      "m": 4,
+      "mode": "Home",
+      "tip": "Flex your foot as you kick back for more glute squeeze",
+      "desc": "On all fours, kick one leg straight back and up",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Glute_Kickback/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Glute_Kickback/1.jpg"
+      ],
+      "guide": [
+        "Kneel on the floor or an exercise mat and bend at the waist with your arms extended in front of you (perpendicular to the torso) in order to get into a kneeling push-up position but with the arms spaced at shoulder width. Your head should be looking forward and the bend of the knees should create a 90-degree angle between the hamstrings and the calves. This will be your starting position.",
+        "As you exhale, lift up your right leg until the hamstrings are in line with the back while maintaining the 90-degree angle bend. Contract the glutes throughout this movement and hold the contraction at the top for a second. Tip: At the end of the movement the upper leg should be parallel to the floor while the calf should be perpendicular to it.",
+        "Go back to the initial position as you inhale and now repeat with the left leg.",
+        "Continue to alternate legs until all of the recommended repetitions have been performed."
+      ],
+      "muscles": [
+        "glutes"
+      ],
+      "dbId": "Glute_Kickback"
+    },
+    {
+      "n": "Cable Kickbacks",
+      "s": "3×12/side",
+      "eq": "Cable Machine",
+      "alt": "Donkey Kicks",
+      "cal": 50,
+      "d": 3,
+      "act": "fire",
+      "m": 4,
+      "mode": "Gym",
+      "tip": "Kick straight back, don't arch your spine",
+      "desc": "Low pulley, kick leg back focusing on glute squeeze",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Swings/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Swings/1.jpg"
+      ],
+      "guide": [],
+      "muscles": [
+        "hamstrings"
+      ],
+      "dbId": "One-Arm_Kettlebell_Swings"
+    }
   ],
-  thighs: [
-    { n: "Sumo Squats", s: "4×20", eq: "None", alt: "Goblet Squats", cal: 60, d: 2, act: "squat", m: 5, mode: "Home", tip: "Wide stance, toes out 45°, drop it DEEP", desc: "Wide squat focusing on inner thighs and glutes" },
-    { n: "Leg Press", s: "4×12", eq: "Leg Press Machine", alt: "Bulgarian Split Squats", cal: 90, d: 3, act: "squat", m: 4, mode: "Gym", tip: "Don't lock your knees at the top", desc: "Push platform away using your legs, controlled return" },
-    { n: "Bulgarian Split Squats", s: "3×12/side", eq: "Stable Chair", alt: "Reverse Lunges", cal: 65, d: 4, act: "squat", m: 4, mode: "Home", tip: "Keep your chest up — this is the king of leg exercises", desc: "One foot elevated on chair, lunge deep with the front leg" },
-    { n: "Leg Extensions", s: "3×15", eq: "Leg Extension Machine", alt: "Wall Sits", cal: 50, d: 2, act: "lift", m: 3, mode: "Gym", tip: "Kick up with power, lower very slowly", desc: "Seated, extend legs up against the pad resistance" },
-    { n: "Curtsy Lunges", s: "3×15/side", eq: "None", alt: "Lateral Lunges", cal: 55, d: 2, act: "squat", m: 4, mode: "Home", tip: "Targets the side of the glutes and thighs for curves", desc: "Step one leg back and across the other in a curtsy" },
-    { n: "Wall Sit", s: "3×60s", eq: "Stable Wall", alt: "Chair Squats", cal: 45, d: 2, act: "plank", m: 3, mode: "Home", tip: "Thighs parallel to floor — that's the sweet spot", desc: "Back flat on wall, slide down to seated position and hold" }
+  "thighs": [
+    {
+      "n": "Sumo Squats",
+      "s": "4×20",
+      "eq": "None",
+      "alt": "Goblet Squats",
+      "cal": 60,
+      "d": 2,
+      "act": "squat",
+      "m": 5,
+      "mode": "Home",
+      "tip": "Wide stance, toes out 45°, drop it DEEP",
+      "desc": "Wide squat focusing on inner thighs and glutes"
+    },
+    {
+      "n": "Leg Press",
+      "s": "4×12",
+      "eq": "Leg Press Machine",
+      "alt": "Bulgarian Split Squats",
+      "cal": 90,
+      "d": 3,
+      "act": "squat",
+      "m": 4,
+      "mode": "Gym",
+      "tip": "Don't lock your knees at the top",
+      "desc": "Push platform away using your legs, controlled return",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Press/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Press/1.jpg"
+      ],
+      "guide": [
+        "Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a medium (shoulder width) foot stance. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).",
+        "Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you. Tip: Make sure that you do not lock your knees. Your torso and the legs should make a perfect 90-degree angle. This will be your starting position.",
+        "As you inhale, slowly lower the platform until your upper and lower legs make a 90-degree angle.",
+        "Pushing mainly with the heels of your feet and using the quadriceps go back to the starting position as you exhale.",
+        "Repeat for the recommended amount of repetitions and ensure to lock the safety pins properly once you are done. You do not want that platform falling on you fully loaded."
+      ],
+      "muscles": [
+        "quadriceps"
+      ],
+      "dbId": "Leg_Press"
+    },
+    {
+      "n": "Bulgarian Split Squats",
+      "s": "3×12/side",
+      "eq": "Stable Chair",
+      "alt": "Reverse Lunges",
+      "cal": 65,
+      "d": 4,
+      "act": "squat",
+      "m": 4,
+      "mode": "Home",
+      "tip": "Keep your chest up — this is the king of leg exercises",
+      "desc": "One foot elevated on chair, lunge deep with the front leg"
+    },
+    {
+      "n": "Leg Extensions",
+      "s": "3×15",
+      "eq": "Leg Extension Machine",
+      "alt": "Wall Sits",
+      "cal": 50,
+      "d": 2,
+      "act": "lift",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Kick up with power, lower very slowly",
+      "desc": "Seated, extend legs up against the pad resistance",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/1.jpg"
+      ],
+      "guide": [
+        "For this exercise you will need to use a leg extension machine. First choose your weight and sit on the machine with your legs under the pad (feet pointed forward) and the hands holding the side bars. This will be your starting position. Tip: You will need to adjust the pad so that it falls on top of your lower leg (just above your feet). Also, make sure that your legs form a 90-degree angle between the lower and upper leg. If the angle is less than 90-degrees then that means the knee is over the toes which in turn creates undue stress at the knee joint. If the machine is designed that way, either look for another machine or just make sure that when you start executing the exercise you stop going down once you hit the 90-degree angle.",
+        "Using your quadriceps, extend your legs to the maximum as you exhale. Ensure that the rest of the body remains stationary on the seat. Pause a second on the contracted position.",
+        "Slowly lower the weight back to the original position as you inhale, ensuring that you do not go past the 90-degree angle limit.",
+        "Repeat for the recommended amount of times."
+      ],
+      "muscles": [
+        "quadriceps"
+      ],
+      "dbId": "Leg_Extensions"
+    },
+    {
+      "n": "Curtsy Lunges",
+      "s": "3×15/side",
+      "eq": "None",
+      "alt": "Lateral Lunges",
+      "cal": 55,
+      "d": 2,
+      "act": "squat",
+      "m": 4,
+      "mode": "Home",
+      "tip": "Targets the side of the glutes and thighs for curves",
+      "desc": "Step one leg back and across the other in a curtsy",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/1.jpg"
+      ],
+      "guide": [
+        "Stand with your torso upright holding two dumbbells in your hands by your sides. This will be your starting position.",
+        "Step forward with your right leg around 2 feet or so from the foot being left stationary behind and lower your upper body down, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: As in the other exercises, do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. Make sure that you keep your front shin perpendicular to the ground.",
+        "Using mainly the heel of your foot, push up and go back to the starting position as you exhale.",
+        "Repeat the movement for the recommended amount of repetitions and then perform with the left leg."
+      ],
+      "muscles": [
+        "quadriceps"
+      ],
+      "dbId": "Dumbbell_Lunges"
+    },
+    {
+      "n": "Wall Sit",
+      "s": "3×60s",
+      "eq": "Stable Wall",
+      "alt": "Chair Squats",
+      "cal": 45,
+      "d": 2,
+      "act": "plank",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Thighs parallel to floor — that's the sweet spot",
+      "desc": "Back flat on wall, slide down to seated position and hold"
+    }
   ],
-  back: [
-    { n: "Lat Pulldowns", s: "3×12", eq: "Cable Machine", alt: "Inverted Table Rows", cal: 55, d: 2, act: "row", m: 3, mode: "Gym", tip: "Pull bar to upper chest, not your stomach", desc: "Weighted pull-down for wide back 'V' shape" },
-    { n: "Superman Hold", s: "3×12", eq: "None", alt: "Swimmers", cal: 35, d: 1, act: "thrust", m: 2, mode: "Home", tip: "Lift arms AND legs at the same time", desc: "Face down, lift arms, chest, and legs simultaneously" },
-    { n: "Seated Rows", s: "3×12", eq: "Cable Row Machine", alt: "Floor Pull-ins", cal: 60, d: 2, act: "row", m: 4, mode: "Gym", tip: "Pull your shoulder blades together like cracking a nut", desc: "Pull handles to your midsection, back straight" },
-    { n: "Inverted Table Rows", s: "3×12", eq: "Sturdy Table", alt: "Floor Pulls", cal: 50, d: 4, act: "row", m: 4, mode: "Home", tip: "Pull your chest up to the table edge — keep core tight", desc: "Lie under table, grab edge, pull chest towards the top" },
-    { n: "Floor Pull-ins", s: "3×15", eq: "Towels/Socks", alt: "Superman", cal: 40, d: 2, act: "row", m: 3, mode: "Home", tip: "Use a smooth floor and focus on lats pulling through", desc: "Lie face down, pull yourself forward on floor using arms" }
+  "back": [
+    {
+      "n": "Lat Pulldowns",
+      "s": "3×12",
+      "eq": "Cable Machine",
+      "alt": "Inverted Table Rows",
+      "cal": 55,
+      "d": 2,
+      "act": "row",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Pull bar to upper chest, not your stomach",
+      "desc": "Weighted pull-down for wide back 'V' shape",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Lat_Pulldown/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Lat_Pulldown/1.jpg"
+      ],
+      "guide": [
+        "Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
+        "Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
+        "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+        "As you breathe out, bring the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.",
+        "After a second at the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.",
+        "Repeat this motion for the prescribed amount of repetitions."
+      ],
+      "muscles": [
+        "lats"
+      ],
+      "dbId": "Wide-Grip_Lat_Pulldown"
+    },
+    {
+      "n": "Superman Hold",
+      "s": "3×12",
+      "eq": "None",
+      "alt": "Swimmers",
+      "cal": 35,
+      "d": 1,
+      "act": "thrust",
+      "m": 2,
+      "mode": "Home",
+      "tip": "Lift arms AND legs at the same time",
+      "desc": "Face down, lift arms, chest, and legs simultaneously",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Superman/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Superman/1.jpg"
+      ],
+      "guide": [
+        "To begin, lie straight and face down on the floor or exercise mat. Your arms should be fully extended in front of you. This is the starting position.",
+        "Simultaneously raise your arms, legs, and chest off of the floor and hold this contraction for 2 seconds. Tip: Squeeze your lower back to get the best results from this exercise. Remember to exhale during this movement. Note: When holding the contracted position, you should look like superman when he is flying.",
+        "Slowly begin to lower your arms, legs and chest back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions prescribed in your program."
+      ],
+      "muscles": [
+        "lower back"
+      ],
+      "dbId": "Superman"
+    },
+    {
+      "n": "Seated Rows",
+      "s": "3×12",
+      "eq": "Cable Row Machine",
+      "alt": "Floor Pull-ins",
+      "cal": 60,
+      "d": 2,
+      "act": "row",
+      "m": 4,
+      "mode": "Gym",
+      "tip": "Pull your shoulder blades together like cracking a nut",
+      "desc": "Pull handles to your midsection, back straight",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Cable_Rows/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Cable_Rows/1.jpg"
+      ],
+      "guide": [
+        "For this exercise you will need access to a low pulley row machine with a V-bar. Note: The V-bar will enable you to have a neutral grip where the palms of your hands face each other. To get into the starting position, first sit down on the machine and place your feet on the front platform or crossbar provided making sure that your knees are slightly bent and not locked.",
+        "Lean over as you keep the natural alignment of your back and grab the V-bar handles.",
+        "With your arms extended pull back until your torso is at a 90-degree angle from your legs. Your back should be slightly arched and your chest should be sticking out. You should be feeling a nice stretch on your lats as you hold the bar in front of you. This is the starting position of the exercise.",
+        "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it until you touch the abdominals. Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard. Hold that contraction for a second and slowly go back to the original position while breathing in.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "muscles": [
+        "middle back"
+      ],
+      "dbId": "Seated_Cable_Rows"
+    },
+    {
+      "n": "Inverted Table Rows",
+      "s": "3×12",
+      "eq": "Sturdy Table",
+      "alt": "Floor Pulls",
+      "cal": 50,
+      "d": 4,
+      "act": "row",
+      "m": 4,
+      "mode": "Home",
+      "tip": "Pull your chest up to the table edge — keep core tight",
+      "desc": "Lie under table, grab edge, pull chest towards the top",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/1.jpg"
+      ],
+      "guide": [
+        "Position a bar in a rack to about waist height. You can also use a smith machine.",
+        "Take a wider than shoulder width grip on the bar and position yourself hanging underneath the bar. Your body should be straight with your heels on the ground with your arms fully extended. This will be your starting position.",
+        "Begin by flexing the elbow, pulling your chest towards the bar. Retract your shoulder blades as you perform the movement.",
+        "Pause at the top of the motion, and return yourself to the start position.",
+        "Repeat for the desired number of repetitions."
+      ],
+      "muscles": [
+        "middle back"
+      ],
+      "dbId": "Inverted_Row"
+    },
+    {
+      "n": "Floor Pull-ins",
+      "s": "3×15",
+      "eq": "Towels/Socks",
+      "alt": "Superman",
+      "cal": 40,
+      "d": 2,
+      "act": "row",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Use a smooth floor and focus on lats pulling through",
+      "desc": "Lie face down, pull yourself forward on floor using arms",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Floor_Hamstring_Stretch/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Floor_Hamstring_Stretch/1.jpg"
+      ],
+      "guide": [
+        "Sit on a mat with your right leg extended in front of you and your left leg bent with your foot against your right inner thigh.",
+        "Lean forward from your hips and reach for your ankle until you feel a stretch in your hamstring. Hold for 15 seconds, then repeat for your other side."
+      ],
+      "muscles": [
+        "hamstrings"
+      ],
+      "dbId": "Seated_Floor_Hamstring_Stretch"
+    }
   ],
-  shoulders: [
-    { n: "Lateral Raises", s: "3×15", eq: "None", alt: "Pulse Raises", cal: 35, d: 2, act: "rai", m: 3, mode: "Home", tip: "Raise arms out like you're pouring a jug of water", desc: "Raise arms out laterally focusing on shoulder caps" },
-    { n: "Smith Machine Press", s: "3×10", eq: "Smith Machine", alt: "Pike Push Ups", cal: 60, d: 3, act: "jump", m: 4, mode: "Gym", tip: "Keep head slightly back as the bar passes", desc: "Fixed path overhead press for shoulder boulders" },
-    { n: "Pike Push Ups", s: "3×10", eq: "None", alt: "Incline Push Ups", cal: 55, d: 4, act: "push", m: 3, mode: "Home", tip: "Look towards your feet, not your hands", desc: "Hips high in 'V' shape, lower head towards floor" },
-    { n: "Cable Face Pulls", s: "3×15", eq: "Cable Machine", alt: "Band Pull-aparts", cal: 40, d: 2, act: "row", m: 3, mode: "Gym", tip: "Pull rope towards your ears, external rotation focus", desc: "High pulley, rope attachment, pull towards face" },
-    { n: "Diamond Push Ups", s: "3×12", eq: "None", alt: "Knee Diamond", cal: 45, d: 3, act: "push", m: 3, mode: "Home", tip: "Diamond shape with hands — targets the triceps", desc: "Push up with hands close together under chest" },
-    { n: "Tricep Pushdowns", s: "3×15", eq: "Cable Machine", alt: "Dips on Chair", cal: 35, d: 1, act: "dip", m: 3, mode: "Gym", tip: "Keep elbows glued to your sides", desc: "Cable pulley, push straight bar or rope down" }
+  "shoulders": [
+    {
+      "n": "Lateral Raises",
+      "s": "3×15",
+      "eq": "None",
+      "alt": "Pulse Raises",
+      "cal": 35,
+      "d": 2,
+      "act": "rai",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Raise arms out like you're pouring a jug of water",
+      "desc": "Raise arms out laterally focusing on shoulder caps"
+    },
+    {
+      "n": "Smith Machine Press",
+      "s": "3×10",
+      "eq": "Smith Machine",
+      "alt": "Pike Push Ups",
+      "cal": 60,
+      "d": 3,
+      "act": "jump",
+      "m": 4,
+      "mode": "Gym",
+      "tip": "Keep head slightly back as the bar passes",
+      "desc": "Fixed path overhead press for shoulder boulders",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Smith_Machine_Overhead_Shoulder_Press/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Smith_Machine_Overhead_Shoulder_Press/1.jpg"
+      ],
+      "guide": [
+        "To begin, place a flat bench (or preferably one with back support) underneath a smith machine. Position the barbell at a height so that when seated on the flat bench, the arms must be almost fully extended to reach the barbell.",
+        "Once you have the correct height, sit slightly in behind the barbell so that there is an imaginary straight line from the tip of your nose to the barbell. Your feet should be stationary. Grab the barbell with the palms facing forward, unlock it and lift it up so that your arms are fully extended. This is the starting position.",
+        "Slowly begin to lower the barbell until it is level with your chin while inhaling.",
+        "Then lift the barbell back to the starting position using your shoulders while exhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "muscles": [
+        "shoulders"
+      ],
+      "dbId": "Smith_Machine_Overhead_Shoulder_Press"
+    },
+    {
+      "n": "Pike Push Ups",
+      "s": "3×10",
+      "eq": "None",
+      "alt": "Incline Push Ups",
+      "cal": 55,
+      "d": 4,
+      "act": "push",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Look towards your feet, not your hands",
+      "desc": "Hips high in 'V' shape, lower head towards floor"
+    },
+    {
+      "n": "Cable Face Pulls",
+      "s": "3×15",
+      "eq": "Cable Machine",
+      "alt": "Band Pull-aparts",
+      "cal": 40,
+      "d": 2,
+      "act": "row",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Pull rope towards your ears, external rotation focus",
+      "desc": "High pulley, rope attachment, pull towards face",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Face_Pull/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Face_Pull/1.jpg"
+      ],
+      "guide": [
+        "Facing a high pulley with a rope or dual handles attached, pull the weight directly towards your face, separating your hands as you do so. Keep your upper arms parallel to the ground."
+      ],
+      "muscles": [
+        "shoulders"
+      ],
+      "dbId": "Face_Pull"
+    },
+    {
+      "n": "Diamond Push Ups",
+      "s": "3×12",
+      "eq": "None",
+      "alt": "Knee Diamond",
+      "cal": 45,
+      "d": 3,
+      "act": "push",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Diamond shape with hands — targets the triceps",
+      "desc": "Push up with hands close together under chest"
+    },
+    {
+      "n": "Tricep Pushdowns",
+      "s": "3×15",
+      "eq": "Cable Machine",
+      "alt": "Dips on Chair",
+      "cal": 35,
+      "d": 1,
+      "act": "dip",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Keep elbows glued to your sides",
+      "desc": "Cable pulley, push straight bar or rope down",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown/1.jpg"
+      ],
+      "guide": [
+        "Attach a straight or angled bar to a high pulley and grab with an overhand grip (palms facing down) at shoulder width.",
+        "Standing upright with the torso straight and a very small inclination forward, bring the upper arms close to your body and perpendicular to the floor. The forearms should be pointing up towards the pulley as they hold the bar. This is your starting position.",
+        "Using the triceps, bring the bar down until it touches the front of your thighs and the arms are fully extended perpendicular to the floor. The upper arms should always remain stationary next to your torso and only the forearms should move. Exhale as you perform this movement.",
+        "After a second hold at the contracted position, bring the bar slowly up to the starting point. Breathe in as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "muscles": [
+        "triceps"
+      ],
+      "dbId": "Triceps_Pushdown"
+    }
   ],
-  chest: [
-    { n: "Standard Push Ups", s: "3×12", eq: "None", alt: "Incline (on chair)", cal: 50, d: 2, act: "push", m: 4, mode: "Home", tip: "Core tight, straight line head to heel", desc: "Classic push-up for chest, shoulders and triceps" },
-    { n: "Bench Press", s: "4×10", eq: "Barbell & Bench", alt: "Standard Push Ups", cal: 80, d: 3, act: "push", m: 5, mode: "Gym", tip: "Retract shoulder blades, push bar over chest", desc: "Primary chest builder using heavy resistance" },
-    { n: "Incline Push Ups", s: "3×15", eq: "Stable Chair", alt: "None", cal: 40, d: 2, act: "push", m: 3, mode: "Home", tip: "Hands on chair — focuses more on the lower chest", desc: "Push up with hands elevated above your feet" },
-    { n: "Pec Deck Machine", s: "3×12", eq: "Pec Deck Machine", alt: "Floor Chest Flyes", cal: 45, d: 2, act: "fly", m: 3, mode: "Gym", tip: "Think about hugging a big tree", desc: "Seated machine flyes for chest definition" }
+  "chest": [
+    {
+      "n": "Standard Push Ups",
+      "s": "3×12",
+      "eq": "None",
+      "alt": "Incline (on chair)",
+      "cal": 50,
+      "d": 2,
+      "act": "push",
+      "m": 4,
+      "mode": "Home",
+      "tip": "Core tight, straight line head to heel",
+      "desc": "Classic push-up for chest, shoulders and triceps",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/1.jpg"
+      ],
+      "guide": [
+        "Lie on the floor face down and place your hands about 36 inches apart while holding your torso up at arms length.",
+        "Next, lower yourself downward until your chest almost touches the floor as you inhale.",
+        "Now breathe out and press your upper body back up to the starting position while squeezing your chest.",
+        "After a brief pause at the top contracted position, you can begin to lower yourself downward again for as many repetitions as needed."
+      ],
+      "muscles": [
+        "chest"
+      ],
+      "dbId": "Pushups"
+    },
+    {
+      "n": "Bench Press",
+      "s": "4×10",
+      "eq": "Barbell & Bench",
+      "alt": "Standard Push Ups",
+      "cal": 80,
+      "d": 3,
+      "act": "push",
+      "m": 5,
+      "mode": "Gym",
+      "tip": "Retract shoulder blades, push bar over chest",
+      "desc": "Primary chest builder using heavy resistance",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/1.jpg"
+      ],
+      "guide": [
+        "Lie back on a flat bench. Using a medium width grip (a grip that creates a 90-degree angle in the middle of the movement between the forearms and the upper arms), lift the bar from the rack and hold it straight over you with your arms locked. This will be your starting position.",
+        "From the starting position, breathe in and begin coming down slowly until the bar touches your middle chest.",
+        "After a brief pause, push the bar back to the starting position as you breathe out. Focus on pushing the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position at the top of the motion, hold for a second and then start coming down slowly again. Tip: Ideally, lowering the weight should take about twice as long as raising it.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "When you are done, place the bar back in the rack."
+      ],
+      "muscles": [
+        "chest"
+      ],
+      "dbId": "Barbell_Bench_Press_-_Medium_Grip"
+    },
+    {
+      "n": "Incline Push Ups",
+      "s": "3×15",
+      "eq": "Stable Chair",
+      "alt": "None",
+      "cal": 40,
+      "d": 2,
+      "act": "push",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Hands on chair — focuses more on the lower chest",
+      "desc": "Push up with hands elevated above your feet"
+    },
+    {
+      "n": "Pec Deck Machine",
+      "s": "3×12",
+      "eq": "Pec Deck Machine",
+      "alt": "Floor Chest Flyes",
+      "cal": 45,
+      "d": 2,
+      "act": "fly",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Think about hugging a big tree",
+      "desc": "Seated machine flyes for chest definition"
+    }
   ],
-  calves: [
-    { n: "Single-Leg Calf Raises", s: "4×15/side", eq: "None", alt: "Step edge", cal: 35, d: 2, act: "jump", m: 3, mode: "Home", tip: "Rise all the way up on toes, lower very slowly", desc: "Stand on one leg, rise onto toes, hold, lower" },
-    { n: "Seated Calf Press", s: "3×20", eq: "Leg Press or Machine", alt: "Seated Squeeze", cal: 40, d: 2, act: "jump", m: 3, mode: "Gym", tip: "Maximum stretch at the bottom", desc: "Press against resistance using only your calf muscles" },
-    { n: "Explosive Star Jumps", s: "3×30s", eq: "None", alt: "Jumping Jacks", cal: 85, d: 2, act: "jump", m: 3, mode: "Home", tip: "Stay light on your feet — bounce off the balls", desc: "Cardio + calf focus through explosive jumping" }
+  "calves": [
+    {
+      "n": "Single-Leg Calf Raises",
+      "s": "4×15/side",
+      "eq": "None",
+      "alt": "Step edge",
+      "cal": 35,
+      "d": 2,
+      "act": "jump",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Rise all the way up on toes, lower very slowly",
+      "desc": "Stand on one leg, rise onto toes, hold, lower"
+    },
+    {
+      "n": "Seated Calf Press",
+      "s": "3×20",
+      "eq": "Leg Press or Machine",
+      "alt": "Seated Squeeze",
+      "cal": 40,
+      "d": 2,
+      "act": "jump",
+      "m": 3,
+      "mode": "Gym",
+      "tip": "Maximum stretch at the bottom",
+      "desc": "Press against resistance using only your calf muscles",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Calf_Raise/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Calf_Raise/1.jpg"
+      ],
+      "guide": [
+        "Sit on the machine and place your toes on the lower portion of the platform provided with the heels extending off. Choose the toe positioning of your choice (forward, in, or out) as per the beginning of this chapter.",
+        "Place your lower thighs under the lever pad, which will need to be adjusted according to the height of your thighs. Now place your hands on top of the lever pad in order to prevent it from slipping forward.",
+        "Lift the lever slightly by pushing your heels up and release the safety bar. This will be your starting position.",
+        "Slowly lower your heels by bending at the ankles until the calves are fully stretched. Inhale as you perform this movement.",
+        "Raise the heels by extending the ankles as high as possible as you contract the calves and breathe out. Hold the top contraction for a second.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "muscles": [
+        "calves"
+      ],
+      "dbId": "Seated_Calf_Raise"
+    },
+    {
+      "n": "Explosive Star Jumps",
+      "s": "3×30s",
+      "eq": "None",
+      "alt": "Jumping Jacks",
+      "cal": 85,
+      "d": 2,
+      "act": "jump",
+      "m": 3,
+      "mode": "Home",
+      "tip": "Stay light on your feet — bounce off the balls",
+      "desc": "Cardio + calf focus through explosive jumping",
+      "imgs": [
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Star_Jump/0.jpg",
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Star_Jump/1.jpg"
+      ],
+      "guide": [
+        "Begin in a relaxed stance with your feet shoulder width apart and hold your arms close to the body.",
+        "To initiate the move, squat down halfway and explode back up as high as possible. Fully extend your entire body, spreading your legs and arms away from the body.",
+        "As you land, bring your limbs back in and absorb your impact through the legs."
+      ],
+      "muscles": [
+        "quadriceps"
+      ],
+      "dbId": "Star_Jump"
+    }
   ]
 };
 
@@ -295,41 +1243,87 @@ function LadyFig({ act, color="#C4547A" }) {
 
 function ExerciseModal({ ex, color, onClose, onLog }) {
   const [done, setDone] = useState(false);
+  const [view, setView] = useState(ex.imgs ? "photos" : "anim");
+  const [imgIdx, setImgIdx] = useState(0);
+
+  // Auto cycle images if available
+  useEffect(() => {
+    if (view === "photos" && ex.imgs?.length > 1) {
+      const itv = setInterval(() => setImgIdx(p => (p + 1) % ex.imgs.length), 1500);
+      return () => clearInterval(itv);
+    }
+  }, [view, ex.imgs]);
 
   return (
     <div style={{ position:"fixed", top:0, left:0, right:0, bottom:0, background:"rgba(255,255,255,0.72)", backdropFilter:"blur(24px)", zIndex:999, display:"flex", flexDirection:"column", padding:24, animation:"fadeIn .4s ease" }}>
       <div style={{ flex:1, overflowY:"auto", paddingBottom:100, paddingTop:10 }} className="noscroll">
         <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:24 }}>
           <div className="hs" style={{ fontSize:28, color: "var(--dark)", lineHeight:1.1 }}>{ex.n}</div>
-          <button onClick={onClose} style={{ background:"#F5EBE8", border:"none", borderRadius:"12px", width:40, height:40, cursor:"pointer", fontSize:18, display:"flex", alignItems:"center", justifyContent:"center", flexShrink:0, transition:"all .2s" }}>✕</button>
+          <button onClick={onClose} style={{ background:"#F5EBE8", border:"none", borderRadius:"12px", width:40, height:40, cursor:"pointer", fontSize:18, display:"flex", alignItems:"center", justifyContent:"center", flexShrink:0 }}>✕</button>
         </div>
         
-        <div style={{ background:`linear-gradient(135deg, ${color}15, ${color}08)`, padding:20, borderRadius:24, textAlign:"center", marginBottom:24, border:`1px solid ${color}20` }}>
-           <div style={{ fontSize:12, fontWeight:800, color, textTransform:"uppercase", letterSpacing:1.5, marginBottom:4 }}>{ex.mode} Session</div>
-           <div className="hm" style={{ fontSize:32, color: "var(--dark)" }}>{ex.n}</div>
+        <div style={{ background:`linear-gradient(135deg, ${color}15, ${color}08)`, padding:20, borderRadius:24, textAlign:"center", marginBottom:20, border:`1px solid ${color}20` }}>
+           <div style={{ fontSize:10, fontWeight:800, color, textTransform:"uppercase", letterSpacing:1.5, marginBottom:4 }}>{ex.mode} Session</div>
+           <div className="hm" style={{ fontSize:26, color: "var(--dark)" }}>{ex.n}</div>
         </div>
 
-        <div style={{ width:"100%", height:240, borderRadius:24, background:`linear-gradient(135deg, ${color}08, transparent)`, display:"flex", justifyContent:"center", alignItems:"center", overflow:"hidden", marginBottom:24, border:`1px solid ${color}15` }}>
-           <div style={{ transform:"scale(2)" }}><LadyFig act={ex.act} color={color}/></div>
+        {/* Media Switcher */}
+        {ex.imgs && (
+          <div style={{ display:"flex", gap:8, marginBottom:16 }}>
+            <button onClick={() => setView("photos")} className="pill" style={{ flex:1, fontSize:11, background:view==="photos"?color:"#F5EBE8", color:view==="photos"?"white":"var(--gray)", border:"none", padding:8 }}>Photos</button>
+            <button onClick={() => setView("anim")} className="pill" style={{ flex:1, fontSize:11, background:view==="anim"?color:"#F5EBE8", color:view==="anim"?"white":"var(--gray)", border:"none", padding:8 }}>Animation</button>
+          </div>
+        )}
+
+        <div style={{ width:"100%", height:260, borderRadius:28, background:`#000`, display:"flex", justifyContent:"center", alignItems:"center", overflow:"hidden", marginBottom:24, border:`4px solid white`, boxShadow:"var(--shadow)" }}>
+           {view === "photos" && ex.imgs ? (
+             <img key={imgIdx} src={ex.imgs[imgIdx]} alt={ex.n} style={{ width:"100%", height:"100%", objectFit:"cover", animation:"fadeIn .4s ease" }} />
+           ) : (
+             <div style={{ transform:"scale(2)" }}><LadyFig act={ex.act} color={color}/></div>
+           )}
         </div>
 
         <Timer minutes={ex.m} onComplete={() => { if('vibrate' in navigator) navigator.vibrate(200); }} />
 
         <div style={{ display:"flex", gap:12, marginBottom:24 }}>
           <div style={{ flex:1, background: "white", boxShadow: "var(--shadow)", padding:"20px 12px", borderRadius:20, textAlign:"center", border:"1.5px solid #F5EBE8" }}>
-            <div style={{ fontSize:11, color:"var(--gray)", marginBottom:6, fontWeight:700, textTransform:"uppercase", letterSpacing:1.2 }}>Reps x Sets</div>
-            <div className="hm" style={{ fontSize:24, color:"var(--dark)" }}>{ex.s}</div>
+            <div style={{ fontSize:11, color:"var(--gray)", marginBottom:6, fontWeight:700, textTransform:"uppercase", letterSpacing:1.2 }}>Rep Goal</div>
+            <div className="hm" style={{ fontSize:22, color:"var(--dark)" }}>{ex.s}</div>
           </div>
           <div style={{ flex:1, background:`${color}08`, boxShadow: "var(--shadow)", padding:"20px 12px", borderRadius:20, textAlign:"center", border:`1.5px solid ${color}22` }}>
             <div style={{ fontSize:11, color:"var(--gray)", marginBottom:6, fontWeight:700, textTransform:"uppercase", letterSpacing:1.2 }}>Burn Est.</div>
-            <div className="hm" style={{ fontSize:24, color }}>{ex.cal} <span style={{fontSize:12,opacity:0.8}}>cal</span></div>
+            <div className="hm" style={{ fontSize:22, color }}>{ex.cal} <span style={{fontSize:12,opacity:0.8}}>cal</span></div>
           </div>
         </div>
 
-        <div className="card" style={{ marginBottom:14, padding:20, background:"rgba(255,255,255,0.6)" }}>
-          <div style={{ fontSize:15, fontWeight:800, marginBottom:10, color:"var(--dark)" }}>Movement Guide</div>
-          <div style={{ fontSize:15, color:"#444", lineHeight:1.7, fontWeight:400 }}>{ex.desc}</div>
-        </div>
+        {/* Enhanced Guide */}
+        {ex.guide && ex.guide.length > 0 ? (
+          <div className="card" style={{ marginBottom:14, padding:20, background:"rgba(255,255,255,0.6)" }}>
+            <div style={{ fontSize:15, fontWeight:800, marginBottom:12, color:"var(--dark)", display:"flex", alignItems:"center", gap:8 }}>
+              <Play size={16} color={color} /> Step-by-Step Guide
+            </div>
+            {ex.guide.map((step, i) => (
+              <div key={i} style={{ display:"flex", gap:12, marginBottom:10 }}>
+                <div style={{ width:20, height:20, borderRadius:"50%", background:color, color:"white", fontSize:10, fontWeight:800, display:"flex", alignItems:"center", justifyContent:"center", flexShrink:0, marginTop:3 }}>{i+1}</div>
+                <div style={{ fontSize:14, color:"#444", lineHeight:1.6 }}>{step}</div>
+              </div>
+            ))}
+          </div>
+        ) : (
+          <div className="card" style={{ marginBottom:14, padding:20, background:"rgba(255,255,255,0.6)" }}>
+            <div style={{ fontSize:15, fontWeight:800, marginBottom:10, color:"var(--dark)" }}>Movement Guide</div>
+            <div style={{ fontSize:15, color:"#444", lineHeight:1.7, fontWeight:400 }}>{ex.desc}</div>
+          </div>
+        )}
+
+        {/* Muscles */}
+        {ex.muscles && ex.muscles.length > 0 && (
+          <div style={{ display:"flex", flexWrap:"wrap", gap:6, marginBottom:20 }}>
+            {ex.muscles.map((m, i) => (
+              <div key={i} style={{ fontSize:10, fontWeight:800, padding:"4px 10px", borderRadius:6, background:"#F5EBE8", color:"var(--gray)", textTransform:"uppercase" }}>Target: {m}</div>
+            ))}
+          </div>
+        )}
 
         {ex.tip && <div className="card" style={{ marginBottom:14, padding:20, background:`${color}05`, border:`1.5px solid ${color}15` }}>
           <div style={{ fontSize:12, fontWeight:800, marginBottom:8, color, textTransform:"uppercase", letterSpacing:1.5 }}>💡 Trainer Tip</div>
@@ -338,7 +1332,7 @@ function ExerciseModal({ ex, color, onClose, onLog }) {
 
         {ex.alt && <div className="card" style={{ marginBottom:30, padding:20, background:"#FDFBF9" }}>
           <div style={{ fontSize:14, fontWeight:800, marginBottom:8, textTransform:"uppercase", letterSpacing:0.5, color:"var(--gray)" }}>Alternative</div>
-          <div style={{ fontSize:15, color:"#555" }}>Don't have a {ex.eq}? Use <b style={{color:"var(--sage)"}}>{ex.alt}</b> instead.</div>
+          <div style={{ fontSize:15, color:"#555" }}>Modified for Home: <b style={{color:"var(--sage)"}}>{ex.alt}</b>.</div>
         </div>}
       </div>
 
