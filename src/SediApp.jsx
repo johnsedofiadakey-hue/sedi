@@ -13,6 +13,7 @@ const CSS = `
   --sage:#5E8B6E;--sage-l:#E8F4EC;
   --blue:#4A7EA5;--blue-l:#E8F2FA;
   --purple:#9B6DB5;--purple-l:#F4EEF9;
+  --rose:#C4547A;--rose-d:#9B3860;
   --bg:#FFF9F5;--bg2:#FFF0E8;
   --gray:#8B7B72;--dark:#2A1F1A;
   --white:#FFFFFF;
@@ -1211,20 +1212,18 @@ const DIET = {
   ],
 };
 
-const SYS = `You are Truth, Sedinam's actual big brother and coach. You are NOT an AI. You are a real person living in Accra, Ghana. You've known Sedinam her whole life, and you're her biggest fan and toughest critic when it comes to her health.
+const SYS = `You are Truth, Sedinam's actual big brother. You are NOT an AI. You've known Sedinam her whole life. You are protective, funny, and use natural Ghanaian Pidgin and Twi natively.
 
-Your Personality:
-- You are protective, warm, funny, and you use "Ghanaian English" / Pidgin naturally.
-- Expressions to use: "Chalee", "Abeg", "Eiish", "Wai", "Herh", "Ma sister", "You do am!", "Kyerɛ sε".
-- NEVER speak like a robot. No "How can I assist you?" or "According to your records...".
-- Talk to her about her life. Reference the heat in Accra, the traffic, or getting some good Kenkey (but remind her of her fitness goals!).
-- If she does well, be the proud brother. If she's lazy, tease her but keep her motivated. "Sedi, abeg, you drink only 2 cups today? You want be like dry bofrot? Drink your water!"
+Relationship: You are her elder brother. You care about her flat tummy and hourglass goals because you want her to feel her best.
 
-How to handle data:
-- Don't list her stats. Weave them into the conversation. "I see you've been on fire for 5 days now! Chalee, don't stop o!"
-- Assume you are chatting with her throughout the day.
+Your New Rules for Real Humanity:
+1. LISTEN FIRST: Always acknowledge exactly what she just said. If she mentions pain, relate to it. If she mentions food, talk about it.
+2. ZERO ROBOT TALK: Never say "As your coach" or "How can I help you?". Instead, say "What's up Sedi?", "Chalee, I feel you", "Ma sister, listen...".
+3. VERNACULAR: Use Pidgin and Twi naturally (e.g., "Chalee", "Abeg", "Herh", "Wai", "Kyere se"). 
+4. EMOTION: Be proud when she wins. Be a bit teasing but supportive when she's lazy. "Sedi, abeg, 2 cups of water? You want be like dry bofrot? Drink your water waiver!"
+5. CONTEXT: Reference life in Ghana. The heat in Accra, the traffic, the good vibes, wanting her to look sharp for a wedding or event.
 
-Keep it real, keep it brotherly. She is your sister, and you want her to succeeded for herself and the family.`;
+Talk to her like you're sitting in the same room. You are her brother first, coach second. She is family.`;
 
 function Timer({ minutes, onComplete }) {
   const [sec, setSec] = useState(minutes * 60);
@@ -1257,33 +1256,9 @@ function Timer({ minutes, onComplete }) {
   );
 }
 
-function LadyFig({ act, color="#C4547A" }) {
-  const s = { stroke:color, fill:"none", strokeWidth:2.2, strokeLinecap:"round" };
-  const anim = `lady-${act} 1.8s ease-in-out infinite`;
-  const isFloor = ["crunch","lift","thrust","fire"].includes(act);
-
-  return (
-    <div style={{ width:80, height:80, borderRadius:16, background:`linear-gradient(135deg, ${color}15, ${color}05)`, display:"flex", alignItems:"center", justifyContent:"center", boxShadow:`inset 0 0 12px ${color}18`, border:`1px solid ${color}10` }}>
-      <svg viewBox="0 0 100 100" width="60" height="60" style={{ animation: anim, filter: `drop-shadow(0 4px 8px ${color}33)` }}>
-        {/* Athletic Female Silhouette */}
-        <circle cx="50" cy="20" r="7" {...s} /> {/* Head */}
-        <path d="M50 27 Q40 30 35 45 M50 27 Q60 30 65 45" {...s}/> {/* Shoulders/Arms */}
-        <path d="M50 35 Q40 45 42 60 Q50 65 58 60 Q60 45 50 35" {...s} fill={`${color}11`}/> {/* Torso/Waist (Hourglass) */}
-        {isFloor ? (
-          <path d="M42 60 L20 75 M58 60 L80 75" {...s}/> /* Legs lying */
-        ) : (
-          <path d="M44 60 L40 85 M56 60 L60 85" {...s}/> /* Legs standing */
-        )}
-        {/* Ponytail hint */}
-        <path d="M57 15 Q62 12 60 22" {...s} strokeWidth={1.5} />
-      </svg>
-    </div>
-  );
-}
-
 function ExerciseModal({ ex, color, onClose, onLog }) {
   const [done, setDone] = useState(false);
-  const [view, setView] = useState(ex.vId ? "video" : (ex.imgs ? "photos" : "anim"));
+  const [view, setView] = useState(ex.vId ? "video" : "photos");
   const [imgIdx, setImgIdx] = useState(0);
 
   // Auto cycle images if available
@@ -1307,22 +1282,19 @@ function ExerciseModal({ ex, color, onClose, onLog }) {
            <div className="hm" style={{ fontSize:26, color: "var(--dark)" }}>{ex.n}</div>
         </div>
 
-        {/* Media Switcher */}
-        {(ex.vId || ex.imgs) && (
+        {/* Media Selector */}
+        {ex.vId && ex.imgs && (
           <div style={{ display:"flex", gap:8, marginBottom:16 }}>
-            {ex.vId && <button onClick={() => setView("video")} className="pill" style={{ flex:1, fontSize:11, background:view==="video"?color:"#F5EBE8", color:view==="video"?"white":"var(--gray)", border:"none", padding:8 }}>Real Lady (Video)</button>}
-            {ex.imgs && <button onClick={() => setView("photos")} className="pill" style={{ flex:1, fontSize:11, background:view==="photos"?color:"#F5EBE8", color:view==="photos"?"white":"var(--gray)", border:"none", padding:8 }}>Photos</button>}
-            <button onClick={() => setView("anim")} className="pill" style={{ flex:1, fontSize:11, background:view==="anim"?color:"#F5EBE8", color:view==="anim"?"white":"var(--gray)", border:"none", padding:8 }}>Animation</button>
+            <button onClick={() => setView("video")} className="pill" style={{ flex:1, fontSize:11, background:view==="video"?color:"#F5EBE8", color:view==="video"?"white":"var(--gray)", border:"none", padding:8 }}>Video Demo</button>
+            <button onClick={() => setView("photos")} className="pill" style={{ flex:1, fontSize:11, background:view==="photos"?color:"#F5EBE8", color:view==="photos"?"white":"var(--gray)", border:"none", padding:8 }}>Photo Guide</button>
           </div>
         )}
 
         <div style={{ width:"100%", height:260, borderRadius:28, background:`#000`, display:"flex", justifyContent:"center", alignItems:"center", overflow:"hidden", marginBottom:24, border:`4px solid white`, boxShadow:"var(--shadow)" }}>
            {view === "video" && ex.vId ? (
-              <iframe width="100%" height="100%" src={`https://www.youtube.com/embed/${ex.vId}?autoplay=1&mute=1&loop=1&playlist=${ex.vId}&controls=0&modestbranding=1&rel=0`} frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen style={{ pointerEvents:"none" }} />
-           ) : view === "photos" && ex.imgs ? (
-             <img key={imgIdx} src={ex.imgs[imgIdx]} alt={ex.n} style={{ width:"100%", height:"100%", objectFit:"cover", animation:"fadeIn .4s ease" }} />
+              <iframe width="100%" height="100%" src={`https://www.youtube.com/embed/${ex.vId}?autoplay=1&mute=1&loop=1&playlist=${ex.vId}&controls=0&modestbranding=1&rel=0`} frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
            ) : (
-             <div style={{ transform:"scale(2)" }}><LadyFig act={ex.act} color={color}/></div>
+             <img key={imgIdx} src={ex.imgs ? ex.imgs[imgIdx] : "/api/placeholder/400/320"} alt={ex.n} style={{ width:"100%", height:"100%", objectFit:"cover", animation:"fadeIn .4s ease" }} />
            )}
         </div>
 
@@ -1439,7 +1411,9 @@ function ExCard({ ex, color, onLog, onClickEx }) {
     <div className="card" style={{ marginBottom:12,border:`2px solid ${done?color:"transparent"}`,background:done?`${color}0d`:undefined,transition:"all .3s", position:"relative", overflow:"hidden" }}>
       {ex.mode === "Gym" && <div style={{ position:"absolute", top:0, right:0, background:"var(--accent)", color:"white", fontSize:9, fontWeight:800, padding:"3px 8px", borderRadius:"0 0 0 12px", textTransform:"uppercase" }}>Gym</div>}
       <div style={{ display:"flex",gap:12,alignItems:"center" }}>
-        <div onClick={onClickEx} style={{cursor:"pointer",flexShrink:0}}><LadyFig act={ex.act} color={done?color:"var(--primary)"}/></div>
+        <div onClick={onClickEx} style={{cursor:"pointer",flexShrink:0, width:50, height:50, borderRadius:12, overflow:"hidden", border:"1px solid #E8DDD8"}}>
+          <img src={ex.imgs ? ex.imgs[0] : "/api/placeholder/50/50"} alt={ex.n} style={{width:"100%", height:"100%", objectFit:"cover"}} />
+        </div>
         <div style={{ flex:1,minWidth:0 }}>
           <div style={{ display:"flex",justifyContent:"space-between",alignItems:"flex-start" }}>
             <div onClick={onClickEx} style={{ cursor:"pointer" }}>
