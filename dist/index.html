@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Sedi Fitness</title>
+    <script type="module" crossorigin src="/assets/index-C1jBMPXF.js"></script>
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Mock window.storage for now until Firebase is fully hooked up
+      if (!window.storage) {
+        window.storage = {
+          get: async (k) => ({ value: localStorage.getItem(k) }),
+          set: async (k, v) => localStorage.setItem(k, v)
+        };
+      }
+    </script>
+  </body>
+</html>
